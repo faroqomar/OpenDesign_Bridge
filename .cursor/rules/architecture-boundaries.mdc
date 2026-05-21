@@ -1,0 +1,32 @@
+---
+description: Architecture boundaries for plugin metadata, skills, scripts, Open Design MCP, and V1/V2 scope
+globs: ["package.json", "scripts/**/*.js", "plugins/**/*.js", "plugins/**/*.md", "plugins/**/.codex-plugin/*.json", "docs/**/*.md", "prompts/**/*.md"]
+alwaysApply: false
+---
+
+# Architecture Boundary Rules
+
+## V1 Scope
+
+V1 returns rendered design reference evidence and notes. It does not edit target app code unless a future adapter and explicit user approval are added.
+
+## Ownership Boundaries
+
+- `plugins/open-design-bridge/skills/*/SKILL.md` owns workflow instructions.
+- `scripts/*.js` owns deterministic local helper behavior.
+- `plugins/open-design-bridge/scripts/*.js` should remain thin wrappers around root scripts.
+- `docs/WORKFLOW.md` owns the operational workflow.
+- `docs/PLUGIN_ARCHITECTURE.md` owns plugin layout and scope.
+- `README.md` owns public onboarding and status.
+
+## Open Design Boundary
+
+Prefer Open Design MCP for reading projects, files, and artifacts. Use Computer Use only for app interactions that MCP cannot perform yet. Never claim direct submit/upload automation exists unless the tool is present and verified.
+
+## Implementation Boundary
+
+Generated Open Design HTML is a reference artifact. Implementation into a target app is a separate V2+ workflow that must inspect that target repo first.
+
+## Duplication Rule
+
+Do not duplicate script logic between root scripts and plugin scripts unless release packaging requires it. If duplication becomes necessary, document why and add a sync check.

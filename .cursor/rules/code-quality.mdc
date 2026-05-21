@@ -1,0 +1,41 @@
+---
+description: Code quality rules for Node/CommonJS scripts, plugin files, Markdown docs, and JSON metadata
+globs: ["**/*.js", "**/*.json", "**/*.md"]
+alwaysApply: false
+---
+
+# Code Quality Rules
+
+## JavaScript
+
+- Keep scripts CommonJS unless `package.json` changes.
+- Validate required CLI arguments before doing work.
+- Exit `2` for usage errors and non-zero for failed checks.
+- Prefer small named helpers for reusable logic.
+- Keep browser launch defaults configurable with environment variables where appropriate.
+- Avoid hidden global state.
+- Avoid writing private paths or secrets to generated output.
+
+## Script Output
+
+- Print a concise success value for human use.
+- Use JSON for structured reports when agents need to parse results.
+- Treat visual-check failures as non-zero exits when the command is being used as a gate.
+
+## Markdown
+
+- Keep public docs factual and current.
+- Avoid hype and unverifiable claims.
+- Mark planned capabilities as planned.
+- Use sanitized paths in public examples.
+
+## JSON Metadata
+
+- Keep plugin metadata valid JSON.
+- Do not leave placeholder homepage/repository values in release-ready plugin metadata.
+- Do not include secrets, local paths, or private project IDs.
+
+## Comments
+
+Use comments sparingly. Explain non-obvious constraints, browser/tool workarounds, or packaging reasons. Do not comment obvious assignments.
+

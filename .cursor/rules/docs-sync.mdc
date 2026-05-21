@@ -1,0 +1,38 @@
+---
+description: Documentation sync rules for public docs, project context, plans, and session logs
+globs: ["README.md", "docs/**/*.md", "ROADMAP.md", "NOTES.md", "prompts/**/*.md", ".cursor/**/*.md", ".TODO/**/*.md"]
+alwaysApply: false
+---
+
+# Docs Sync Rules
+
+## Update Triggers
+
+Update docs when:
+
+- workflow steps change
+- plugin layout changes
+- script arguments or outputs change
+- release status changes
+- public/private boundary changes
+- a new verification command is added
+- a case study is added or sanitized
+
+## Source Mapping
+
+- Product goal: `docs/PROJECT_BRIEF.md`
+- Operational workflow: `docs/WORKFLOW.md`
+- Plugin layout: `docs/PLUGIN_ARCHITECTURE.md`
+- Release plan: `docs/PUBLISHING_NOTES.md`
+- Public status: `README.md`
+- Project agent context: `.cursor/PROJECT_CONTEXT.md`
+- Session trace: `docs/LOG/SESSION_*.md`
+
+## Public Docs Style
+
+Public-facing docs should be calm, specific, and honest. Avoid hype, vague superiority claims, and unsupported "first/only" language.
+
+## Session Logs
+
+For meaningful plans, keep `docs/LOG/SESSION_<PLAN_NAME>_<YYYY-MM-DD>.md` append-only. Log scan findings, blockers, deviations, verification, and closeout.
+

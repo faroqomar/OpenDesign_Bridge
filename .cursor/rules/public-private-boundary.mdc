@@ -1,0 +1,41 @@
+---
+description: Public/private information boundary for docs, examples, notes, case studies, and private strategy
+alwaysApply: true
+---
+
+# Public/Private Boundary Rules
+
+## Public-Safe Content
+
+Public docs may contain:
+
+- generic plugin workflow
+- sanitized examples
+- install instructions
+- contribution ideas
+- project status
+- known limitations
+
+## Private-Only Content
+
+Keep these under `.private/`:
+
+- exact local file paths
+- private Open Design project IDs
+- private screenshot/source evidence
+- personal project/account details
+- unpublished strategy
+- unapproved customer/client content
+
+## Sanitization Pattern
+
+Use public placeholders such as:
+
+```text
+<local-screenshot-path>
+<private-open-design-project-id>
+<generated-artifact-name>
+```
+
+When exact evidence matters for future local work, store it in `.private/` and reference it from the session log as private local evidence.
+

@@ -1,0 +1,33 @@
+---
+description: Release, deployment, publishing, versioning, and local plugin install rules
+globs: ["package.json", "README.md", "docs/PUBLISHING_NOTES.md", "plugins/open-design-bridge/**"]
+alwaysApply: false
+---
+
+# Release And Deployment Rules
+
+## Current Release Status
+
+The project is private and unpublished. Public release is planned, not complete.
+
+## Release Readiness
+
+Before public release:
+
+- Replace placeholder homepage/repository metadata.
+- Confirm local Codex plugin installation and discovery.
+- Run `npm run check:js`.
+- Test at least one end-to-end Open Design artifact render.
+- Scrub public docs and metadata for private details.
+- Keep known limitations visible.
+
+## Versioning
+
+- Patch version: docs fixes, small script fixes.
+- Minor version: new helper command, new skill behavior, new visual check.
+- Major version: breaking CLI args, renamed skill, changed plugin layout.
+
+## Publishing Claims
+
+Do not claim marketplace, npm, or GitHub release support until those channels are actually set up and verified.
+

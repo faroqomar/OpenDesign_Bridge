@@ -1,0 +1,51 @@
+---
+description: Testing and verification gates for OpenDesign Bridge
+alwaysApply: true
+---
+
+# Testing And Verification Rules
+
+## Existing Verification
+
+The repo currently defines:
+
+```bash
+npm run check:js
+```
+
+Use it after script, plugin-wrapper, package, or workflow changes.
+
+## Behavior Verification
+
+When render or overlap behavior changes, use real fixture proof:
+
+```bash
+npm run render -- <fixture.html> out/design-preview.png
+npm run check-overlap -- <fixture.html> <selector-a> <selector-b>
+```
+
+Record the fixture path, viewport, output PNG path, and result summary in the session log.
+
+## Planned Commands
+
+These are not defined yet:
+
+```bash
+npm test
+npm run lint
+npm run typecheck
+npm run build
+```
+
+Do not claim they passed. Plans may include adding them as future work.
+
+## Completion Rule
+
+No "done" without:
+
+- files changed
+- commands run
+- commands skipped with reason
+- docs sync status
+- remaining risk
+

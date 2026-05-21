@@ -1,0 +1,35 @@
+---
+description: Security and privacy rules for OpenDesign Bridge docs, plugin metadata, scripts, and examples
+alwaysApply: true
+---
+
+# Security And Privacy Rules
+
+## Never Publish
+
+Do not place these in public docs, plugin metadata, prompts, or examples:
+
+- API keys, tokens, cookies, or credentials.
+- Exact local screenshot paths.
+- Private Open Design project IDs.
+- Personal account data.
+- Raw private screenshots or client data unless explicitly approved.
+- Unpublished business strategy or release tactics.
+
+## Tool Safety
+
+- Use Open Design MCP for reads where possible.
+- Use Computer Use only for required app interaction.
+- Do not automate credential entry or expose secrets in logs.
+- Do not copy private project state into public examples.
+
+## Script Safety
+
+- Treat file paths as local input; validate required args.
+- Avoid sending local files to external services unless the workflow explicitly requires it and the user has provided/approved the input.
+- Keep generated reports free of secrets and unnecessary absolute paths.
+
+## Review Gate
+
+Before release or public-doc updates, run a private-info scrub with `rg` for likely local paths, project IDs, tokens, and placeholders.
+

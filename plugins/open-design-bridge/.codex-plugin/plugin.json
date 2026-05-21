@@ -1,0 +1,36 @@
+{
+  "name": "open-design-bridge",
+  "version": "0.1.0",
+  "description": "Bridge Codex and Open Design for screenshot-driven UI redesign workflows.",
+  "author": {
+    "name": "Eros"
+  },
+  "license": "MIT",
+  "keywords": [
+    "open-design",
+    "codex",
+    "ui-redesign",
+    "screenshot-to-design",
+    "design-to-code"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenDesign Bridge",
+    "shortDescription": "Send screenshots to Open Design and bring finished designs back to Codex.",
+    "longDescription": "OpenDesign Bridge provides a repeatable workflow for screenshot-driven UI redesigns: submit context to Open Design, wait for the generated artifact, render the result, check obvious visual issues, and prepare implementation notes.",
+    "developerName": "Eros",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "brandColor": "#D4906A",
+    "defaultPrompt": [
+      "Use OpenDesign Bridge on this screenshot and return the redesigned screen",
+      "Send this UI issue to Open Design and render the result",
+      "Check the Open Design output for overlap before implementation"
+    ],
+    "screenshots": []
+  }
+}

@@ -1,0 +1,48 @@
+---
+description: Project overview, source-of-truth docs, and agent workflow for OpenDesign Bridge
+alwaysApply: true
+---
+
+# Project Overview Rules
+
+## Always Read Current Project Sources
+
+Before meaningful changes, inspect:
+
+- `AGENTS.md`
+- `.cursor/PROJECT_CONTEXT.md`
+- `README.md`
+- `package.json`
+- `docs/PROJECT_BRIEF.md`
+- `docs/WORKFLOW.md`
+- `docs/PLUGIN_ARCHITECTURE.md`
+- `docs/PUBLISHING_NOTES.md`
+- `ROADMAP.md`
+- plugin files under `plugins/open-design-bridge/`
+- relevant scripts under `scripts/`
+
+Use `rg --files` to confirm paths.
+
+## Real Stack
+
+This is a Node/CommonJS Codex plugin workflow scaffold with Markdown docs and Playwright helper scripts. It is not a target application or database-backed service.
+
+## Agent Workflow
+
+Use `.cursor/Agents/` for project-local agents:
+
+- `@Planner` creates detailed plans and session logs.
+- `@PlanCritic` hardens plans before execution.
+- `@Architect` owns plugin/package/script architecture.
+- `@OpenDesignUX` owns design handoff and rendered visual QA.
+- `@APIContract` owns skill, script, and report contracts.
+- `@Executor` implements approved plans.
+- `@CodeGuard` reviews code and compatibility.
+- `@Sentinel` validates final gates.
+- `@DocsKeeper` keeps docs aligned.
+- `@ReleaseOps` owns release readiness.
+- `@SystemEvolution` improves the agent system from logs.
+
+## Public/Private Default
+
+Assume the repo may become public. Keep private/local evidence in `.private/`, not public docs.
